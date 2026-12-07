@@ -43,11 +43,11 @@ The paper compares PV-MoE-Adapter with **13 baselines** across three families. T
 | 2 | Transformer | iTransformer | [thuml/iTransformer](https://github.com/thuml/iTransformer) | ICLR 2024 |
 | 3 | Transformer | PatchTST | [yuqinie98/PatchTST](https://github.com/yuqinie98/PatchTST) | ICLR 2023 |
 | 4 | Transformer | FAiT | [AONE-NLP/FAiT](https://github.com/AONE-NLP/FAiT) | KDD 2026 |
-| 5 | Linear & structured temporal | DLinear | [cure-lab/LTSF-Linear](https://github.com/cure-lab/LTSF-Linear) | AAAI 2023 |
-| 6 | Linear & structured temporal | LatentTSF | [Muyiiiii/LatentTSF](https://github.com/Muyiiiii/LatentTSF) | ICML 2026 |
-| 7 | Linear & structured temporal | TimesNet | [thuml/Time-Series-Library](https://github.com/thuml/Time-Series-Library) | ICLR 2023 |
-| 8 | Linear & structured temporal | TimeMixer++ | [ICLR paper and resources](https://openreview.net/forum?id=1CLzLXSFNn) | ICLR 2025 |
-| 9 | Linear & structured temporal | XLinear | [Zaiwen/XLinear](https://github.com/Zaiwen/XLinear) | AAAI 2026 |
+| 5 | Linear temporal | DLinear | [cure-lab/LTSF-Linear](https://github.com/cure-lab/LTSF-Linear) | AAAI 2023 |
+| 6 | Linear temporal | LatentTSF | [Muyiiiii/LatentTSF](https://github.com/Muyiiiii/LatentTSF) | ICML 2026 |
+| 7 | Linear temporal | TimesNet | [thuml/Time-Series-Library](https://github.com/thuml/Time-Series-Library) | ICLR 2023 |
+| 8 | Linear temporal | TimeMixer++ | [ICLR paper and resources](https://openreview.net/forum?id=1CLzLXSFNn) | ICLR 2025 |
+| 9 | Linear temporal | XLinear | [Zaiwen/XLinear](https://github.com/Zaiwen/XLinear) | AAAI 2026 |
 | 10 | TSFM Foundation Models | Chronos-2 | [amazon/chronos-2](https://huggingface.co/amazon/chronos-2) | arXiv 2025 (preprint) |
 | 11 | TSFM Foundation Models | Moirai-MoE-small | [Salesforce/moirai-moe-1.0-R-small](https://huggingface.co/Salesforce/moirai-moe-1.0-R-small) | ICML 2025 |
 | 12 | TSFM Foundation Models | Time-MoE-50M | [Maple728/TimeMoE-50M](https://huggingface.co/Maple728/TimeMoE-50M) | ICLR 2025 |
