@@ -37,21 +37,22 @@ For each station and indicator, nMAE and nMSE use the standard deviation fitted 
 
 The paper compares PV-MoE-Adapter with **13 baselines** across three families. The nine task-specific models were trained or adapted on Taihu. The four foundation models use released checkpoints in zero-shot mode for the main comparison. The links below point to upstream projects or checkpoints. The repository provides the PV-MoE-Adapter implementation and experiment configuration files. The baseline implementations and trained weights are obtained separately.
 
-| # | Family | Model | Upstream code or checkpoint |
-| ---: | :--- | :--- | :--- |
-| 1 | Transformer | Autoformer | [thuml/Autoformer](https://github.com/thuml/Autoformer) |
-| 2 | Transformer | iTransformer | [thuml/iTransformer](https://github.com/thuml/iTransformer) |
-| 3 | Transformer | PatchTST | [yuqinie98/PatchTST](https://github.com/yuqinie98/PatchTST) |
-| 4 | Transformer | FAiT | [AONE-NLP/FAiT](https://github.com/AONE-NLP/FAiT) |
-| 5 | Linear and structured temporal | DLinear | [cure-lab/LTSF-Linear](https://github.com/cure-lab/LTSF-Linear) |
-| 6 | Linear and structured temporal | LatentTSF | [Muyiiiii/LatentTSF](https://github.com/Muyiiiii/LatentTSF) |
-| 7 | Linear and structured temporal | TimesNet | [thuml/Time-Series-Library](https://github.com/thuml/Time-Series-Library) |
-| 8 | Linear and structured temporal | TimeMixer++ | [ICLR paper and resources](https://openreview.net/forum?id=1CLzLXSFNn) |
-| 9 | Linear and structured temporal | XLinear | [Zaiwen/XLinear](https://github.com/Zaiwen/XLinear) |
-| 10 | Foundation | Chronos-2 | [amazon/chronos-2](https://huggingface.co/amazon/chronos-2) |
-| 11 | Foundation | Moirai-MoE-small | [Salesforce/moirai-moe-1.0-R-small](https://huggingface.co/Salesforce/moirai-moe-1.0-R-small) |
-| 12 | Foundation | Time-MoE-50M | [Maple728/TimeMoE-50M](https://huggingface.co/Maple728/TimeMoE-50M) |
-| 13 | Foundation | Timestral-123M | [mistralai/Timestral-123M](https://huggingface.co/mistralai/Timestral-123M) |
+| # | Family | Model | Upstream code or checkpoint | Publication |
+| ---: | :--- | :--- | :--- | :--- |
+| 1 | Transformer-based Forecasting | Autoformer | [thuml/Autoformer](https://github.com/thuml/Autoformer) | NeurIPS 2021 |
+| 2 | Transformer-based Forecasting | iTransformer | [thuml/iTransformer](https://github.com/thuml/iTransformer) | ICLR 2024 |
+| 3 | Transformer-based Forecasting | PatchTST | [yuqinie98/PatchTST](https://github.com/yuqinie98/PatchTST) | ICLR 2023 |
+| 4 | Transformer-based Forecasting | FAiT | [AONE-NLP/FAiT](https://github.com/AONE-NLP/FAiT) | KDD 2026 |
+| 5 | Linear and structured temporal | DLinear | [cure-lab/LTSF-Linear](https://github.com/cure-lab/LTSF-Linear) | AAAI 2023 |
+| 6 | Linear and structured temporal | LatentTSF | [Muyiiiii/LatentTSF](https://github.com/Muyiiiii/LatentTSF) | ICML 2026 |
+| 7 | Linear and structured temporal | TimesNet | [thuml/Time-Series-Library](https://github.com/thuml/Time-Series-Library) | ICLR 2023 |
+| 8 | Linear and structured temporal | TimeMixer++ | [ICLR paper and resources](https://openreview.net/forum?id=1CLzLXSFNn) | ICLR 2025 |
+| 9 | Linear and structured temporal | XLinear | [Zaiwen/XLinear](https://github.com/Zaiwen/XLinear) | AAAI 2026 |
+| 10 | Time-Series Foundation Models | Chronos-2 | [amazon/chronos-2](https://huggingface.co/amazon/chronos-2) | arXiv 2025 (preprint) |
+| 11 | Time-Series Foundation Models | Moirai-MoE-small | [Salesforce/moirai-moe-1.0-R-small](https://huggingface.co/Salesforce/moirai-moe-1.0-R-small) | ICML 2025 |
+| 12 | Time-Series Foundation Models | Time-MoE-50M | [Maple728/TimeMoE-50M](https://huggingface.co/Maple728/TimeMoE-50M) | ICLR 2025 |
+| 13 | Time-Series Foundation Models | Timestral-123M | [mistralai/Timestral-123M](https://huggingface.co/mistralai/Timestral-123M) | arXiv 2026 (preprint) |
+
 
 ## Results
 
