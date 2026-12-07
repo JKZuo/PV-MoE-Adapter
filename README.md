@@ -48,10 +48,10 @@ The paper compares PV-MoE-Adapter with **13 baselines** across three families. T
 | 7 | Linear temporal | TimesNet | [thuml/Time-Series-Library](https://github.com/thuml/Time-Series-Library) | ICLR 2023 |
 | 8 | Linear temporal | TimeMixer++ | [ICLR paper and resources](https://openreview.net/forum?id=1CLzLXSFNn) | ICLR 2025 |
 | 9 | Linear temporal | XLinear | [Zaiwen/XLinear](https://github.com/Zaiwen/XLinear) | AAAI 2026 |
-| 10 | TSFM Foundation Models | Chronos-2 | [amazon/chronos-2](https://huggingface.co/amazon/chronos-2) | arXiv 2025 (preprint) |
-| 11 | TSFM Foundation Models | Moirai-MoE-small | [Salesforce/moirai-moe-1.0-R-small](https://huggingface.co/Salesforce/moirai-moe-1.0-R-small) | ICML 2025 |
-| 12 | TSFM Foundation Models | Time-MoE-50M | [Maple728/TimeMoE-50M](https://huggingface.co/Maple728/TimeMoE-50M) | ICLR 2025 |
-| 13 | TSFM Foundation Models | Timestral-123M | [mistralai/Timestral-123M](https://huggingface.co/mistralai/Timestral-123M) | arXiv 2026 (preprint) |
+| 10 | TSFM Foundation | Chronos-2 | [amazon/chronos-2](https://huggingface.co/amazon/chronos-2) | arXiv 2025 (preprint) |
+| 11 | TSFM Foundation | Moirai-MoE-small | [Salesforce/moirai-moe-1.0-R-small](https://huggingface.co/Salesforce/moirai-moe-1.0-R-small) | ICML 2025 |
+| 12 | TSFM Foundation | Time-MoE-50M | [Maple728/TimeMoE-50M](https://huggingface.co/Maple728/TimeMoE-50M) | ICLR 2025 |
+| 13 | TSFM Foundation | Timestral-123M | [mistralai/Timestral-123M](https://huggingface.co/mistralai/Timestral-123M) | arXiv 2026 (preprint) |
 
 
 ## Results
